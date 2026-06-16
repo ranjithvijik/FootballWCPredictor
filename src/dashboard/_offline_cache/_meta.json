@@ -1,0 +1,7 @@
+{
+  "run_id": "3073f4988648462aa77fd3a3614d830e",
+  "n_sims": 10000,
+  "champion_run_id": "e8e7b193e6fd454586ecd36b1586e7b7",
+  "champion_model_name": "ridge",
+  "inference_timestamp": "2026-06-11T19:25:54.387955+00:00"
+}
